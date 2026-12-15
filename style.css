@@ -1,0 +1,48 @@
+body {
+  margin: 0;
+  padding-right: 220px; /* mismo ancho que el navbar */
+}
+
+.navbar-derecha {
+  position: fixed;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  width: 220px;
+  box-sizing: border-box;
+  padding: 24px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  background: #111111;
+  overflow-y: auto;
+  z-index: 1000;
+}
+
+.navbar-derecha a {
+  color: #f5f5f5;
+  text-decoration: none;
+  padding: 10px 12px;
+  border-radius: 6px;
+}
+
+.navbar-derecha a:hover,
+.navbar-derecha a:focus-visible {
+  background: #2a2a2a;
+}
+
+/* En móvil pasa a ser una barra superior */
+@media (max-width: 768px) {
+  body {
+    padding-right: 0;
+  }
+
+  .navbar-derecha {
+    position: sticky;
+    bottom: auto;
+    width: 100%;
+    flex-direction: row;
+    overflow-x: auto;
+  }
+  
+}
