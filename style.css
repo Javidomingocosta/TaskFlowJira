@@ -65,29 +65,30 @@ body {
 }
 
 .boton:hover {
-    background-color: #4343a9;
+  background-color: #4343a9;
 }
 
 .boton.activo {
-    background-color: #41429d;
+  background-color: #41429d;
 }
 
 .cohete {
-    width: 150px;
-    margin: 50px auto 16px;   
+  width: 150px;
+  margin: 50px auto 16px;   
 }
 
 .textonavbar {
-    text-align: center;
-    font-size: 17px;
-    line-height: 1.5;
-    margin: 0;
+  text-align: center;
+  font-size: 17px;
+  line-height: 1.5;
+  margin: 0;
 }
 
 .raya {
-    width: 100px;
-    margin: 16px auto 0;   
+  width: 100px;
+  margin: 16px auto 0;   
 }
+
 
 /*Search bar*/
 .home {
@@ -134,11 +135,8 @@ body {
 .user img {
   width: 40px;
   height: 40px;
-  border-radius: 50%;               /* la hace redonda */
+  border-radius: 50%;
 }
-
-
-
 
 
 /*team inicio*/
@@ -146,45 +144,104 @@ body {
   display: flex;
   gap: 24px;
 }
+
+.jira {
+  flex: 1;
+  
+}
+
 /* SALUDO */
 .team {
-    display: flex;
-    align-items: center;
-    gap: 20px;
-    height: 130px;
-    padding: 0 30px;
-    border-radius: 16px;
-    background: #dfe2fd;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  height: 130px;
+  padding: 0 30px;
+  border-radius: 16px;
+  background: #dfe2fd;
 }
 
 .team h2 {
-    margin-bottom: 8px;
-    font-size: 34px;
+  margin-bottom: 8px;
+  font-size: 34px;
 }
 
 .team p {
-    font-size: 18px;
+  font-size: 18px;
 }
 
 .mano {
-    font-size: 52px;
+  font-size: 52px;
 }
 
 .avion {
-    margin-left: auto;
-    font-size: 70px;
+  margin-left: auto;
+  font-size: 70px;
 }
 /*team fin*/
 .stats {
   width: 300px;
   flex-shrink: 0;
 }
+
+
+/*Nueva tarea*/
+
+
+.newtask {
+  margin-top: 20px;
+  padding: 16px;
+  border: 1px solid #ddd;
+  border-radius: 16px;
+}
+
+
+.añadirtarea h3 {
+  margin: 0 0 12px 0;
+  font-size: 20px;
+}
+
+
+.escribetarea {
+  display: flex;
+  flex-direction: row;
+  gap: 12px;
+}
+
+
+.escribetarea input {
+  flex: 1;
+  min-width: 0;
+}
+
+
+.escribetarea input,
+.escribetarea select {
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+}
+
+
+.escribetarea button {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  background-color: #6366e8;
+  color: white;
+  cursor: pointer;
+}
+
+
+
+
+
   /* PANEL DERECHO */
 .progreso {
-    height: 600px;
-    padding: 24px;
-    border-radius: 16px;
-    background: white;
+  height: 600px;
+  padding: 24px;
+  border-radius: 16px;
+  background: white;
 }
 
 .progreso h3 {
@@ -197,63 +254,63 @@ body {
 }
 
 .circulo {
-    width: 170px;
-    height: 170px;
-    margin: 24px auto;
-    padding: 18px;
-    border-radius: 50%;
-    background: conic-gradient(#3fa34d 33%, #e1e3ee 33%);
+  width: 170px;
+  height: 170px;
+  margin: 24px auto;
+  padding: 18px;
+  border-radius: 50%;
+  background: conic-gradient(#3fa34d 33%, #e1e3ee 33%);
 }
 
 .circulo div {
-    height: 134px;
-    border-radius: 50%;
-    background: white;
-    font-size: 34px;
-    font-weight: bold;
-    line-height: 134px;
-    text-align: center;
+  height: 134px;
+  border-radius: 50%;
+  background: white;
+  font-size: 34px;
+  font-weight: bold;
+  line-height: 134px;
+  text-align: center;
 }
 
 .progreso p {
-    width: 140px;
-    margin: 0 auto;
-    font-size: 17px;
-    line-height: 1.4;
-    text-align: center;
+  width: 140px;
+  margin: 0 auto;
+  font-size: 17px;
+  line-height: 1.4;
+  text-align: center;
 }
 
 .progreso hr {
-    margin: 24px 0;
-    border: none;
-    border-top: 1px solid #d5d7e6;
+  margin: 24px 0;
+  border: none;
+  border-top: 1px solid #d5d7e6;
 }
 
 .progreso li {
-    display: flex;
-    justify-content: space-between;
-    margin-top: 14px;
-    font-size: 17px;
+  display: flex;
+  justify-content: space-between;
+  margin-top: 14px;
+  font-size: 17px;
 }
 
 .animo {
-    height: 262px;
-    margin-top: 24px;
-    padding: 24px;
-    border-radius: 16px;
-    background: #dfe2fd;
-    text-align: center;
+  height: 262px;
+  margin-top: 24px;
+  padding: 24px;
+  border-radius: 16px;
+  background: #dfe2fd;
+  text-align: center;
 }
 
 .copa {
-    font-size: 70px;
+  font-size: 70px;
 }
 
 .animo h2 {
-    margin: 12px 0;
+  margin: 12px 0;
 }
 
 .animo p {
-    font-size: 17px;
-    line-height: 1.5;
+  font-size: 17px;
+  line-height: 1.5;
 }
