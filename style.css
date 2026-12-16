@@ -1,3 +1,6 @@
+* {
+  box-sizing: border-box;
+}
 body {
   margin: 0;
   font-family: Arial, sans-serif;
@@ -12,8 +15,9 @@ body {
   display: flex;
   flex-direction: column;
   background-color: #111111;
-  height: 100vh;
-  width: 220px;
+  min-height: 100vh;
+  width: 250px;
+  flex-shrink: 0;
   padding: 24px 16px;
   color: white;
 }
@@ -137,7 +141,44 @@ body {
 
 
 
+/*team inicio*/
+.content {
+  display: flex;
+  gap: 24px;
+}
+/* SALUDO */
+.team {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    height: 130px;
+    padding: 0 30px;
+    border-radius: 16px;
+    background: #dfe2fd;
+}
 
+.team h2 {
+    margin-bottom: 8px;
+    font-size: 34px;
+}
+
+.team p {
+    font-size: 18px;
+}
+
+.mano {
+    font-size: 52px;
+}
+
+.avion {
+    margin-left: auto;
+    font-size: 70px;
+}
+/*team fin*/
+.stats {
+  width: 300px;
+  flex-shrink: 0;
+}
   /* PANEL DERECHO */
 .progreso {
     height: 600px;
@@ -147,7 +188,12 @@ body {
 }
 
 .progreso h3 {
-    font-size: 20px;
+  margin: 0;
+}
+
+.progreso ul {
+  margin: 0;
+  padding: 0;
 }
 
 .circulo {
