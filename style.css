@@ -143,6 +143,7 @@ body {
 .content {
   display: flex;
   gap: 24px;
+  margin-top: 20px;
 }
 
 .jira {
@@ -231,7 +232,6 @@ body {
   color: white;
   cursor: pointer;
 }
-
 
 
 
