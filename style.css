@@ -9,6 +9,7 @@ body {
 .page{
   display: flex;
   flex-direction: row;
+  min-height: 100vh;
 }
 
 .navbar {
@@ -96,6 +97,7 @@ body {
   flex-direction: column;
   padding: 24px;
   flex: 1;
+  min-width: 0;
 }
 
 .searchbar {
@@ -144,11 +146,13 @@ body {
   display: flex;
   gap: 24px;
   margin-top: 20px;
+  flex: 1;
 }
 
 .jira {
+  display: flex;
   flex: 1;
-  
+  flex-direction: column;
 }
 
 /* SALUDO */
@@ -181,6 +185,9 @@ body {
 }
 /*team fin*/
 .stats {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
   width: 300px;
   flex-shrink: 0;
 }
@@ -233,13 +240,221 @@ body {
   cursor: pointer;
 }
 
+/* Panel de tareas */
+
+.estado{
+  flex: 1;
+  display: flex;
+  flex-direction: row;
+  gap: 16px;
+  margin-top: 20px;
+}
+
+.do{
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  background: #dfe2fd;
+  padding: 12px;
+  margin-bottom: 0;
+  border-radius: 15px;
+  /* width: 320px; */
+  flex: 1;
+  font-family: Arial, sans-serif;
+}
+
+.titulo {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 12px;
+  padding: 5px 15px;
+}
+
+.titulo p {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 0;
+  font-weight: bold;
+}
+
+.azul {
+  width: 14px;
+  height: 14px;
+  justify-content: center;
+  border-radius: 50%;
+  background: #1558d6;
+}
+
+.contador {
+  background: #c9dcf8;
+  padding: 6px 12px;
+  border-radius: 50%;
+}
+
+.task {
+  background: white;
+  border-radius: 10px;
+  padding: 14px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
+}
+
+.up {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.circulo-check {
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
+  border: 2px solid #c3c7da;
+  border-radius: 50%;
+}
+
+.nombre {
+  flex: 1;
+  margin: 0;
+}
+
+.menu {
+  color: #6b7094;
+}
+
+.down {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-top: 10px;
+  padding-left: 30px;
+  font-size: 14px;
+  color: #6b7094;
+}
+
+.tag {
+  padding: 4px 12px;
+  border-radius: 20px;
+  background: #e1b2f0;
+  color: blue;
+}
+
+.tag-2{
+  padding: 4px 12px;
+  border-radius: 20px;
+  background: #db9ef0;
+  color: rgb(48, 48, 83);
+}
+
+.tag-3{
+  padding: 4px 12px;
+  border-radius: 20px;
+  background: #cdfdc7;
+  color: rgb(74, 88, 51);
+}
 
 
 
-  /* PANEL DERECHO */
+/* Progress */
+
+.progress{
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  background: #f9ffe4;
+  padding: 12px;
+  margin-bottom: 0;
+  border-radius: 15px;
+  /* width: 320px; */
+  flex: 1;
+  font-family: Arial, sans-serif;
+}
+
+.verde{
+  width: 14px;
+  height: 14px;
+  justify-content: center;
+  border-radius: 50%;
+  background: #3fa34d;
+}
+
+.contador-2{
+  background: #f7ffef;
+  padding: 6px 12px;
+  border-radius: 50%;
+}
+
+.tag-4{
+  padding: 4px 12px;
+  border-radius: 20px;
+  background: #a5e29d;
+  color: rgb(247, 124, 9);
+}
+
+.tag-5{
+  padding: 4px 12px;
+  border-radius: 20px;
+  background: #ee8869;
+  color: rgb(255, 0, 0);
+}
+
+/* done */
+.done{
+display: flex;
+  flex-direction: column;
+  gap: 10px;
+  background: #f6ffd6;
+  padding: 12px;
+  margin-bottom: 0;
+  border-radius: 15px;
+  /* width: 320px; */
+  flex: 1;
+  font-family: Arial, sans-serif;
+}
+
+.contador-3{
+  background: #f7ffef;
+  padding: 6px 12px;
+  border-radius: 50%;
+}
+
+.tick{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 22px;
+  height: 22px;
+  background: #0f9d6b;
+  border-radius: 50%;
+  color: white;
+  font-size: 13px;
+}
+
+.circulo-tick{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 18px;
+  height: 18px;
+  background: #0f9d6b;
+  border-radius: 50%;
+  color: white;
+  font-size: 11px;
+}
+
+.tachado{
+  text-decoration: line-through;
+  color: #6b7094;
+}
+
+
+/* PANEL DERECHO */
 .progreso {
-  height: 600px;
-  padding: 24px;
+  /* height: 600px; */
+  height: auto;
+  padding: 20px;
   border-radius: 16px;
   background: white;
 }
@@ -256,7 +471,7 @@ body {
 .circulo {
   width: 170px;
   height: 170px;
-  margin: 24px auto;
+  margin: 24px auto 12px;
   padding: 18px;
   border-radius: 50%;
   background: conic-gradient(#3fa34d 33%, #e1e3ee 33%);
@@ -281,7 +496,7 @@ body {
 }
 
 .progreso hr {
-  margin: 24px 0;
+  margin: 16px 0;
   border: none;
   border-top: 1px solid #d5d7e6;
 }
@@ -289,25 +504,25 @@ body {
 .progreso li {
   display: flex;
   justify-content: space-between;
-  margin-top: 14px;
+  margin-top: 10px;
   font-size: 17px;
 }
 
 .animo {
-  height: 262px;
-  margin-top: 24px;
-  padding: 24px;
+  height: auto;
+  margin-top: 0;
+  padding: 16px;
   border-radius: 16px;
   background: #dfe2fd;
   text-align: center;
 }
 
 .copa {
-  font-size: 70px;
+  font-size: 50px;
 }
 
 .animo h2 {
-  margin: 12px 0;
+  margin: 8px 0;
 }
 
 .animo p {
